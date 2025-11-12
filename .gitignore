@@ -1,0 +1,7 @@
+# macOS specific files
+.DS_Store
+.localized
+.Spotlight-V100
+.Trashes
+Icon?
+._*
